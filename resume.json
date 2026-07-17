@@ -1,0 +1,150 @@
+{
+  "name": "Mehedi Hasan Shanto",
+  "headline": "Full-Stack Developer & Founder",
+  "roles": [
+    "Full-Stack Developer",
+    "Founder & Entrepreneur",
+    "CS Student @ IUB",
+    "Applied ML Enthusiast"
+  ],
+  "location": "Dhaka, Bangladesh",
+  "photo": "photo.png",
+  "resume_file": "cv.pdf",
+  "available": true,
+  "years_experience": "2+",
+  "focus": [
+    "Full-Stack Product Development",
+    "SaaS & Founder-Led Engineering",
+    "Applied Machine Learning"
+  ],
+  "contact": {
+    "email": "shantomehedihasan2001@gmail.com",
+    "phone": "+8801322080199",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/Mehedi222" },
+      { "label": "Website", "url": "https://hasanshanto.w3spaces.com" }
+    ]
+  },
+  "summary": "CS student and founder building full-stack products end to end, from database schema to production UI.",
+  "about": "Full-stack developer and entrepreneur based in Dhaka, Bangladesh, currently studying Computer Science at Independent University, Bangladesh (IUB). I co-founded Linking Overseas Ltd, architecting its BMET-licensed recruitment platform, while founding StockHub, a portfolio-tracking SaaS, and taking on freelance client work along the way.",
+  "metrics": [
+    { "value": "2", "label": "Companies co-founded / founded" },
+    { "value": "5-doc", "label": "Technical documentation suite authored" },
+    { "value": "3+", "label": "Full-stack projects shipped end to end" }
+  ],
+  "experience": [
+    {
+      "role": "IT Officer & Co-Founder",
+      "company": "Linking Overseas Ltd - BMET-licensed manpower recruitment agency (RL-2081)",
+      "dates": "2024 - Present",
+      "bullets": [
+        "Architected and built the company platform on Next.js 16, TypeScript, and Tailwind CSS v4, including BullMQ/Redis job queuing and Prisma Accelerate/PgBouncer connection pooling for scale.",
+        "Built OCR-based passport and CV scanning with MRZ parsing to automate candidate document intake.",
+        "Authored a five-document technical documentation suite covering architecture, infra, and workflows."
+      ],
+      "tags": ["Next.js 16", "OCR + MRZ parsing", "BullMQ / Redis"]
+    },
+    {
+      "role": "Founder",
+      "company": "StockHub - Portfolio Tracking SaaS",
+      "dates": "2024 - Present",
+      "bullets": [
+        "Built end to end on Next.js 16, React 19, TypeScript (strict), Prisma 7, PostgreSQL, and BetterAuth, deployed on Vercel."
+      ],
+      "tags": ["Next.js 16 + React 19", "Prisma 7 + PostgreSQL", "Deployed on Vercel"]
+    },
+    {
+      "role": "Freelance Full-Stack Developer",
+      "company": "Self-employed",
+      "dates": "2024 - Present",
+      "bullets": [
+        "Delivered custom web applications using React, Node.js, and PostgreSQL for diverse clients."
+      ],
+      "tags": ["React", "Node.js", "PostgreSQL"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Linking Overseas Ltd - Recruitment Platform",
+      "tag": "Full-Stack Platform",
+      "description": "Company platform for a BMET-licensed manpower recruitment agency (RL-2081), built end to end with BullMQ/Redis job queuing, Prisma Accelerate/PgBouncer connection pooling, and OCR-based passport/CV scanning with MRZ parsing to automate candidate intake.",
+      "link": "",
+      "stack": ["Next.js 16", "TypeScript", "Tailwind CSS v4", "BullMQ", "Redis", "Prisma Accelerate", "PgBouncer"]
+    },
+    {
+      "title": "StockHub",
+      "tag": "Portfolio Tracking SaaS",
+      "description": "A portfolio-tracking SaaS built end to end as founder, from database schema to production UI, with strict TypeScript, Prisma 7, PostgreSQL, and BetterAuth, deployed on Vercel.",
+      "link": "",
+      "stack": ["Next.js 16", "React 19", "TypeScript", "Prisma 7", "PostgreSQL", "BetterAuth", "Vercel"]
+    },
+    {
+      "title": "Freelance Full-Stack Development",
+      "tag": "Client Work",
+      "description": "Custom web applications delivered for diverse clients as a freelance full-stack developer, from database design through to deployed UI.",
+      "link": "",
+      "stack": ["React", "Node.js", "PostgreSQL"]
+    },
+    {
+      "title": "Tomato Leaf Disease Detection",
+      "tag": "Applied ML",
+      "description": "A CNN-based classifier with GradCAM explainability, served via Streamlit with a two-tier access control system.",
+      "link": "",
+      "stack": ["TensorFlow", "Keras", "Streamlit", "Python", "GradCAM"]
+    },
+    {
+      "title": "LangChain Content Generation Agent",
+      "tag": "AI Agent",
+      "description": "A working local content-generation agent, built while studying LangChain's Models, Prompts, Chains, Memory, and Agents modules in depth.",
+      "link": "",
+      "stack": ["LangChain", "Python"]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Frontend",
+      "items": ["Next.js", "React", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+      "icon": "code"
+    },
+    {
+      "group": "Backend & Data",
+      "items": ["Prisma", "PostgreSQL", "Redis / BullMQ"],
+      "icon": "cloud"
+    },
+    {
+      "group": "AI / Tools",
+      "items": ["LangChain", "TensorFlow / Keras"],
+      "icon": "ai"
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science",
+      "school": "Independent University, Bangladesh (IUB)",
+      "year": "Undergraduate"
+    }
+  ],
+  "languages": ["Bangla (native)", "English (fluent)"],
+  "chatbot": [
+    {
+      "q": "What's your strongest skill?",
+      "a": "Full-stack development with Next.js, React, and TypeScript, building products end to end from database schema (Prisma/PostgreSQL) to production UI."
+    },
+    {
+      "q": "What are you currently working on?",
+      "a": "I'm co-founder and IT Officer at Linking Overseas Ltd, a BMET-licensed manpower recruitment agency, where I architected their platform on Next.js 16. In parallel I'm founding StockHub, a portfolio-tracking SaaS."
+    },
+    {
+      "q": "Do you have experience with AI or machine learning?",
+      "a": "Yes. I built a CNN-based tomato leaf disease classifier with GradCAM explainability, and a local LangChain content-generation agent covering Models, Prompts, Chains, Memory, and Agents."
+    },
+    {
+      "q": "Are you available for freelance work?",
+      "a": "Yes, I take on freelance full-stack projects and have delivered custom web applications using React, Node.js, and PostgreSQL for a range of clients."
+    },
+    {
+      "q": "What's your educational background?",
+      "a": "I'm a B.Sc. Computer Science student at Independent University, Bangladesh (IUB)."
+    }
+  ]
+}
